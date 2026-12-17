@@ -859,3 +859,46 @@ img {
 @media (max-height: 330px) {
   #header-home .header-content h1 {
     font-size: 2rem; } }
+
+/* Room for the Websites for Contractors link without clipping the header. */
+@media (max-width: 800px) {
+  #main-nav ul {
+    flex-wrap: wrap;
+    justify-content: flex-end; }
+  #main-nav a {
+    white-space: nowrap; }
+  #main-nav li {
+    padding: 1rem 0.65rem; }
+  #header-inner {
+    height: auto;
+    min-height: 5.5rem; } }
+
+@media (max-width: 660px) {
+  #main-nav {
+    flex-direction: column;
+    align-items: center; }
+  #main-nav ul {
+    justify-content: center;
+    width: 100%; }
+  #main-nav li {
+    padding: 0.45rem 0.55rem; }
+  #header-inner {
+    height: auto;
+    min-height: 5.5rem; } }
+
+@media (max-width: 500px) {
+  #main-nav ul {
+    justify-content: center;
+    width: 100%; }
+  #main-nav li {
+    padding: 0.4rem 0.5rem; }
+  #header-inner {
+    height: auto;
+    min-height: 10rem; }
+  #header-home {
+    height: auto;
+    min-height: 10rem; } }
+
+@media (max-width: 380px) {
+  #main-nav li {
+    padding: 0.35rem 0.4rem; } }
