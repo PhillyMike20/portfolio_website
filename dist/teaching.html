@@ -412,6 +412,13 @@
         color: #ececec;
       }
 
+      .teaching-dossier-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        justify-content: flex-end;
+      }
+
       .teaching-showcase {
         display: grid;
         gap: 1.2rem;
@@ -491,6 +498,11 @@
           grid-template-columns: 1fr auto;
         }
 
+        .teaching-dossier-actions {
+          flex-direction: column;
+          align-items: stretch;
+        }
+
         .teaching-showcase {
           grid-template-columns: repeat(3, 1fr);
         }
@@ -518,8 +530,13 @@
           padding: 2.2rem 0 2.4rem;
         }
 
-        .teaching-actions .teaching-btn {
+        .teaching-actions .teaching-btn,
+        .teaching-dossier-actions .teaching-btn {
           width: 100%;
+        }
+
+        .teaching-dossier-actions {
+          justify-content: stretch;
         }
       }
 
@@ -568,6 +585,7 @@
             </p>
             <div class="teaching-actions">
               <a class="teaching-btn teaching-btn-primary" href="img/Evidence_of_Teaching_Effectiveness.pdf" target="_blank" rel="noopener">Open the 6-page dossier</a>
+              <a class="teaching-btn teaching-btn-ghost" href="img/Michael_Stirm_II_CV.pdf" target="_blank" rel="noopener">View CV</a>
               <a class="teaching-btn teaching-btn-ghost" href="#philosophy">Read the teaching philosophy</a>
             </div>
           </div>
@@ -750,7 +768,10 @@
               <h3>Read the full 6-page dossier</h3>
               <p>These quotations are selected excerpts. The complete Evidence of Teaching Effectiveness PDF includes supervisor observations, faculty endorsements, student evaluations, and recent digital pedagogy work.</p>
             </div>
-            <a class="teaching-btn teaching-btn-primary" href="img/Evidence_of_Teaching_Effectiveness.pdf" target="_blank" rel="noopener">Download the full dossier</a>
+            <div class="teaching-dossier-actions">
+              <a class="teaching-btn teaching-btn-primary" href="img/Evidence_of_Teaching_Effectiveness.pdf" target="_blank" rel="noopener">Download the full dossier</a>
+              <a class="teaching-btn teaching-btn-ghost" href="img/Michael_Stirm_II_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+            </div>
           </div>
         </div>
       </section>
