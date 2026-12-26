@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="icon" href="img/favicon.ico">
+    <title>Teaching | Instructional Designer, Instructional Technologist, Educator</title>
+    <meta name="description" content="College-level English teaching by Michael Stirm II: teaching philosophy, selected evidence of teaching effectiveness, and featured course design projects." />
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://kit.fontawesome.com/ef376e9172.js" crossorigin="anonymous"></script>
+    <style>
+      .teaching-page {
+        --teaching-accent: #57dbc5;
+        --teaching-accent-dark: #1f7a6c;
+        --teaching-dark: #333;
+        --teaching-ink: #2b2b2b;
+        --teaching-muted: #4a4a4a;
+        --teaching-cream: #fbf6f1;
+        --teaching-light: #f4f4f4;
+        --teaching-line: #d9d2ca;
+        --teaching-white: #fff;
+        font-family: "Zilla Slab", Georgia, serif;
+        font-weight: 400;
+        color: var(--teaching-ink);
+        background: var(--teaching-white);
+      }
+
+      .teaching-page h1,
+      .teaching-page h2,
+      .teaching-page h3,
+      .teaching-page h4 {
+        text-transform: none;
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      .teaching-wrap {
+        width: min(1120px, calc(100% - 2.5rem));
+        margin: 0 auto;
+      }
+
+      .teaching-hero {
+        background:
+          linear-gradient(rgba(28, 28, 28, 0.78), rgba(28, 28, 28, 0.82)),
+          url("img/lightpic.jpg") no-repeat 20% 30% / cover;
+        color: #fff;
+        padding: 3.25rem 0 3.5rem;
+      }
+
+      .teaching-hero-grid {
+        display: grid;
+        gap: 1.75rem;
+      }
+
+      .teaching-kicker {
+        margin: 0 0 0.7rem;
+        color: #dff8f3;
+        font-size: 0.92rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .teaching-hero h1 {
+        margin: 0 0 1rem;
+        font-size: clamp(2.1rem, 5vw, 3.35rem);
+        max-width: 16ch;
+      }
+
+      .teaching-hero-lead {
+        margin: 0 0 1.5rem;
+        max-width: 40rem;
+        font-size: 1.2rem;
+        line-height: 1.65;
+        color: #f4f4f4;
+      }
+
+      .teaching-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      .teaching-btn {
+        display: inline-block;
+        padding: 0.85rem 1.45rem;
+        border: 2px solid transparent;
+        border-radius: 3px;
+        font-weight: 700;
+        text-decoration: none;
+        text-align: center;
+      }
+
+      .teaching-btn-primary {
+        background: var(--teaching-accent);
+        color: #1b1b1b;
+      }
+
+      .teaching-btn-primary:hover {
+        background: #7fe5d3;
+        color: #1b1b1b;
+      }
+
+      .teaching-btn-ghost {
+        background: transparent;
+        color: #fff;
+        border-color: #fff;
+      }
+
+      .teaching-btn-ghost:hover {
+        background: #fff;
+        color: var(--teaching-dark);
+      }
+
+      .teaching-btn-dark {
+        background: var(--teaching-dark);
+        color: #fff;
+      }
+
+      .teaching-btn-dark:hover {
+        background: #1f7a6c;
+        color: #fff;
+      }
+
+      .teaching-hero-card {
+        background: rgba(255, 255, 255, 0.96);
+        color: var(--teaching-ink);
+        border-top: 5px solid var(--teaching-accent);
+        border-radius: 6px;
+        padding: 1.3rem 1.4rem 1.4rem;
+      }
+
+      .teaching-hero-card h2 {
+        margin: 0 0 0.7rem;
+        font-size: 1.2rem;
+      }
+
+      .teaching-hero-card ul {
+        margin: 0;
+        padding: 0;
+      }
+
+      .teaching-hero-card li {
+        position: relative;
+        padding-left: 1.15rem;
+        margin-top: 0.45rem;
+        line-height: 1.5;
+      }
+
+      .teaching-hero-card li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.55em;
+        width: 0.45rem;
+        height: 0.45rem;
+        border-radius: 50%;
+        background: var(--teaching-accent);
+      }
+
+      .teaching-metrics {
+        background: var(--teaching-dark);
+        color: #fff;
+        padding: 1.4rem 0;
+      }
+
+      .teaching-metrics-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1rem;
+      }
+
+      .teaching-metric {
+        text-align: center;
+        padding: 0.4rem 0.6rem;
+        border-right: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .teaching-metric:last-child {
+        border-right: 0;
+      }
+
+      .teaching-metric strong {
+        display: block;
+        color: var(--teaching-accent);
+        font-size: clamp(1.7rem, 3vw, 2.3rem);
+        line-height: 1.1;
+      }
+
+      .teaching-metric span {
+        display: block;
+        margin-top: 0.3rem;
+        font-size: 0.98rem;
+        letter-spacing: 0.02em;
+      }
+
+      .teaching-section {
+        padding: 3.4rem 0;
+      }
+
+      .teaching-section-alt {
+        background: var(--teaching-cream);
+      }
+
+      .teaching-section-head {
+        max-width: 44rem;
+        margin: 0 auto 2rem;
+        text-align: center;
+      }
+
+      .teaching-section-head h2 {
+        margin: 0 0 0.55rem;
+        font-size: clamp(1.7rem, 3.5vw, 2.2rem);
+      }
+
+      .teaching-rule {
+        width: 3.4rem;
+        height: 3px;
+        margin: 0 auto 0.9rem;
+        background: var(--teaching-accent);
+        border: 0;
+      }
+
+      .teaching-section-head p {
+        margin: 0;
+        color: var(--teaching-muted);
+        font-size: 1.12rem;
+        line-height: 1.6;
+      }
+
+      .teaching-timeline {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .teaching-appointment {
+        display: grid;
+        grid-template-columns: 8.5rem 1fr;
+        gap: 1.1rem;
+        background: #fff;
+        border: 1px solid var(--teaching-line);
+        border-left: 5px solid var(--teaching-accent);
+        border-radius: 6px;
+        padding: 1.15rem 1.25rem;
+      }
+
+      .teaching-year {
+        color: var(--teaching-accent-dark);
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      .teaching-appointment h3 {
+        margin: 0 0 0.25rem;
+        font-size: 1.28rem;
+      }
+
+      .teaching-role {
+        margin: 0 0 0.4rem;
+        font-weight: 600;
+      }
+
+      .teaching-appointment p:last-child {
+        margin: 0;
+        color: var(--teaching-muted);
+      }
+
+      .teaching-philosophy-intro {
+        display: grid;
+        gap: 1.4rem;
+        margin-bottom: 2rem;
+      }
+
+      .teaching-philosophy-intro p {
+        margin: 0;
+        font-size: 1.12rem;
+        line-height: 1.7;
+      }
+
+      .teaching-pullquote {
+        margin: 0;
+        padding: 1.3rem 1.4rem;
+        background: var(--teaching-dark);
+        color: #fff;
+        border-left: 6px solid var(--teaching-accent);
+        border-radius: 0 6px 6px 0;
+      }
+
+      .teaching-pullquote p {
+        margin: 0;
+        font-size: 1.28rem;
+        line-height: 1.5;
+        font-weight: 600;
+      }
+
+      .teaching-values {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .teaching-value {
+        background: #fff;
+        border: 1px solid var(--teaching-line);
+        border-radius: 8px;
+        padding: 1.25rem 1.25rem 1.3rem;
+      }
+
+      .teaching-value-num {
+        display: inline-grid;
+        place-items: center;
+        width: 2.15rem;
+        height: 2.15rem;
+        margin-bottom: 0.7rem;
+        border-radius: 50%;
+        background: var(--teaching-accent);
+        color: #1b1b1b;
+        font-weight: 700;
+      }
+
+      .teaching-value h3 {
+        margin: 0 0 0.55rem;
+        font-size: 1.22rem;
+      }
+
+      .teaching-value p {
+        margin: 0;
+        line-height: 1.65;
+      }
+
+      .teaching-closing {
+        display: grid;
+        gap: 1rem;
+        margin-top: 1.4rem;
+      }
+
+      .teaching-closing article {
+        background: var(--teaching-light);
+        border-radius: 6px;
+        padding: 1.25rem 1.3rem;
+      }
+
+      .teaching-closing h3 {
+        margin: 0 0 0.5rem;
+        font-size: 1.18rem;
+      }
+
+      .teaching-closing p {
+        margin: 0;
+        line-height: 1.65;
+      }
+
+      .teaching-quotes {
+        display: grid;
+        gap: 1rem;
+      }
+
+      .teaching-quote {
+        background: #fff;
+        border: 1px solid var(--teaching-line);
+        border-radius: 8px;
+        padding: 1.3rem 1.3rem 1.15rem;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+      }
+
+      .teaching-badge {
+        display: inline-block;
+        margin-bottom: 0.75rem;
+        padding: 0.18rem 0.6rem;
+        border-radius: 999px;
+        background: var(--teaching-dark);
+        color: #fff;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .teaching-quote blockquote {
+        margin: 0 0 0.9rem;
+        font-size: 1.12rem;
+        line-height: 1.6;
+      }
+
+      .teaching-quote footer {
+        color: var(--teaching-muted);
+        font-size: 0.98rem;
+      }
+
+      .teaching-dossier {
+        margin-top: 1.6rem;
+        padding: 1.5rem 1.4rem;
+        background: var(--teaching-dark);
+        color: #fff;
+        border-radius: 8px;
+        display: grid;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .teaching-dossier h3 {
+        margin: 0 0 0.35rem;
+        font-size: 1.35rem;
+      }
+
+      .teaching-dossier p {
+        margin: 0;
+        color: #ececec;
+      }
+
+      .teaching-showcase {
+        display: grid;
+        gap: 1.2rem;
+      }
+
+      .teaching-project {
+        display: grid;
+        background: #fff;
+        border: 1px solid var(--teaching-line);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .teaching-project img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .teaching-project-body {
+        padding: 1.2rem 1.25rem 1.35rem;
+      }
+
+      .teaching-project h3 {
+        margin: 0.55rem 0 0.45rem;
+        font-size: 1.3rem;
+      }
+
+      .teaching-project p {
+        margin: 0 0 0.9rem;
+        line-height: 1.6;
+      }
+
+      .teaching-project a {
+        color: var(--teaching-ink);
+        font-weight: 700;
+        border-bottom: 2px solid var(--teaching-accent);
+      }
+
+      .teaching-project a:hover {
+        color: var(--teaching-accent-dark);
+      }
+
+      .teaching-badge-live {
+        background: var(--teaching-accent-dark);
+      }
+
+      .teaching-badge-portfolio {
+        background: #3d4a48;
+      }
+
+      @media (min-width: 800px) {
+        .teaching-hero-grid {
+          grid-template-columns: 1.45fr 0.9fr;
+          align-items: center;
+          gap: 2.5rem;
+        }
+
+        .teaching-philosophy-intro {
+          grid-template-columns: 1.2fr 0.8fr;
+          align-items: start;
+        }
+
+        .teaching-values {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .teaching-value:last-child {
+          grid-column: 1 / -1;
+        }
+
+        .teaching-quotes {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .teaching-dossier {
+          grid-template-columns: 1fr auto;
+        }
+
+        .teaching-showcase {
+          grid-template-columns: repeat(3, 1fr);
+        }
+
+        .teaching-closing {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 799px) {
+        .teaching-metrics-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .teaching-metric:nth-child(2) {
+          border-right: 0;
+        }
+
+        .teaching-appointment {
+          grid-template-columns: 1fr;
+          gap: 0.35rem;
+        }
+
+        .teaching-hero {
+          padding: 2.2rem 0 2.4rem;
+        }
+
+        .teaching-actions .teaching-btn {
+          width: 100%;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .teaching-metrics-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .teaching-metric {
+          border-right: 0;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+          padding-bottom: 0.8rem;
+        }
+
+        .teaching-metric:last-child {
+          border-bottom: 0;
+        }
+      }
+    </style>
+  </head>
+  <body class="teaching-page">
+    <header id="header-inner">
+      <div class="container">
+        <nav id="main-nav">
+          <img src="img/logo.png" alt="My Portfolio" id="logo" />
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="work.html">Work</a></li>
+            <li><a href="teaching.html" class="current">Teaching</a></li>
+            <li><a href="websites/index.html">Websites for Contractors</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="teaching-hero" aria-labelledby="teaching-hero-title">
+        <div class="teaching-wrap teaching-hero-grid">
+          <div>
+            <p class="teaching-kicker">Higher Education &amp; Digital Pedagogy</p>
+            <h1 id="teaching-hero-title">College English taught with clarity, care, and purpose.</h1>
+            <p class="teaching-hero-lead">
+              I teach composition, literature, research, and information literacy in person, online, and asynchronously. My classroom work spans four higher-education appointments and a continuing practice of digital course design.
+            </p>
+            <div class="teaching-actions">
+              <a class="teaching-btn teaching-btn-primary" href="img/Evidence_of_Teaching_Effectiveness.pdf" target="_blank" rel="noopener">Open the 6-page dossier</a>
+              <a class="teaching-btn teaching-btn-ghost" href="#philosophy">Read the teaching philosophy</a>
+            </div>
+          </div>
+          <aside class="teaching-hero-card" aria-labelledby="teaching-ready-title">
+            <h2 id="teaching-ready-title">Ready to teach</h2>
+            <ul>
+              <li>In-person composition, literature, and research courses</li>
+              <li>Online and asynchronous writing and information literacy instruction</li>
+              <li>Developmental reading and writing through undergraduate English</li>
+              <li>Course communities, Canvas design, and literary digital humanities</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="teaching-metrics" aria-label="Teaching impact">
+        <div class="teaching-wrap teaching-metrics-grid">
+          <div class="teaching-metric">
+            <strong>4</strong>
+            <span>Higher-Ed Institutions</span>
+          </div>
+          <div class="teaching-metric">
+            <strong>180+</strong>
+            <span>SJU Students</span>
+          </div>
+          <div class="teaching-metric">
+            <strong>30+</strong>
+            <span>Workshops</span>
+          </div>
+          <div class="teaching-metric">
+            <strong>~50%</strong>
+            <span>Fewer Course Inquiries</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="teaching-section" id="appointments" aria-labelledby="appointments-title">
+        <div class="teaching-wrap">
+          <div class="teaching-section-head">
+            <h2 id="appointments-title">Higher Education Appointments</h2>
+            <hr class="teaching-rule" />
+            <p>Four formal college-level teaching appointments in composition, literature, developmental English, and undergraduate research.</p>
+          </div>
+          <div class="teaching-timeline">
+            <article class="teaching-appointment">
+              <p class="teaching-year">2019–2020</p>
+              <div>
+                <h3>Saint Joseph’s University</h3>
+                <p class="teaching-role">Adjunct Professor, Department of English</p>
+                <p>The Craft of Language. More than 180 undergraduates taught, supported by a custom digital course community.</p>
+              </div>
+            </article>
+            <article class="teaching-appointment">
+              <p class="teaching-year">2014–2015</p>
+              <div>
+                <h3>Stockton University</h3>
+                <p class="teaching-role">Adjunct Instructor, William T. Daly School of General Studies</p>
+                <p>College Writing and Introduction to Research (GEN 2240).</p>
+              </div>
+            </article>
+            <article class="teaching-appointment">
+              <p class="teaching-year">2009–2013</p>
+              <div>
+                <h3>Atlantic Cape Community College</h3>
+                <p class="teaching-role">Adjunct Instructor, Department of English</p>
+                <p>English Composition I and Introduction to Literature.</p>
+              </div>
+            </article>
+            <article class="teaching-appointment">
+              <p class="teaching-year">2009–2011</p>
+              <div>
+                <h3>Camden County College</h3>
+                <p class="teaching-role">Adjunct Instructor, Department of Academic Skills English</p>
+                <p>Reading II &amp; III and Writing II &amp; III.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="teaching-section teaching-section-alt" id="philosophy" aria-labelledby="philosophy-title">
+        <div class="teaching-wrap">
+          <div class="teaching-section-head">
+            <h2 id="philosophy-title">Teaching Philosophy</h2>
+            <hr class="teaching-rule" />
+            <p>Five values that have consistently shaped my teaching: thoroughness, positive student–teacher relationships, reflection and flexibility, relevance and engagement, and combining proven practices with new approaches.</p>
+          </div>
+
+          <div class="teaching-philosophy-intro">
+            <p>
+              My teaching philosophy is grounded in a simple belief: students learn best when expectations are clear, the material feels meaningful, and they know that their instructor is invested in their success. Whether I am teaching writing, research, or information literacy, I strive to create a learning environment that is rigorous but approachable, structured but flexible, and attentive to the different experiences students bring to the classroom. Five values that have consistently shaped my teaching are 1) thoroughness, 2) positive student–teacher relationships, 3) reflection and flexibility, 4) relevance and engagement, and 5) a willingness to combine proven teaching practices with new approaches.
+            </p>
+            <blockquote class="teaching-pullquote">
+              <p>Students learn best when expectations are clear, the material feels meaningful, and they know that their instructor is invested in their success.</p>
+            </blockquote>
+          </div>
+
+          <div class="teaching-values">
+            <article class="teaching-value">
+              <div class="teaching-value-num">1</div>
+              <h3>Thoroughness</h3>
+              <p>Clarity and thoroughness are the foundation of my teaching. As an undergraduate, I learned firsthand how much a carefully designed course can affect a student's ability to succeed. Clear expectations, thoughtfully structured assignments, and meaningful feedback do more than organize a course; they allow students to focus their energy on learning rather than trying to decipher what an instructor wants from them. In my own teaching, I therefore place considerable emphasis on transparent assignment instructions, well-organized course materials, and careful preparation.</p>
+            </article>
+            <article class="teaching-value">
+              <div class="teaching-value-num">2</div>
+              <h3>Positive Student–Teacher Relationships</h3>
+              <p>At the same time, effective teaching depends upon building relationships characterized by both accessibility and appropriate expectations. I want students to see me as enthusiastic, knowledgeable, and approachable while understanding that the classroom is a shared intellectual space in which their participation and effort matter. My experience teaching developmental reading and writing reinforced this principle. Students often arrive with very different levels of confidence and preparation, and an instructor's willingness to listen, encourage, and provide individualized support can make a substantial difference. I view mentorship and one-on-one interaction not as separate from teaching, but as important extensions of it.</p>
+            </article>
+            <article class="teaching-value">
+              <div class="teaching-value-num">3</div>
+              <h3>Reflection and Flexibility</h3>
+              <p>Good teaching also requires self-awareness and flexibility. No syllabus or lesson plan survives contact with a classroom unchanged. I continually evaluate what is working, what is not, and what students' performance may be telling me about the design of a course. Earlier in my teaching career, for example, I noticed that the quality of student work declined when two substantial assignments were scheduled too closely together. Rather than simply attributing the problem to student effort, I reconsidered the course design and adjusted the schedule to give students sufficient time to engage meaningfully with both assignments. Experiences like this have taught me that rigor and flexibility are not opposites. Thoughtful flexibility can help students meet rigorous expectations more successfully.</p>
+            </article>
+            <article class="teaching-value">
+              <div class="teaching-value-num">4</div>
+              <h3>Relevance and Engagement</h3>
+              <p>I also believe strongly that relevance inspires engagement. Students are more likely to invest in learning when they understand how a concept connects to their goals, interests, communities, or future work. In an Introduction to Research course, for example, I asked students to identify someone working in a profession that interested them, research that individual or organization, and prepare a professional informational-interview request. The assignment developed research and writing skills while simultaneously asking students to imagine how those skills could function beyond the classroom. I try to create similar connections whenever possible, particularly when teaching writing, research, and information literacy.</p>
+            </article>
+            <article class="teaching-value">
+              <div class="teaching-value-num">5</div>
+              <h3>Combining Proven Practices with New Approaches</h3>
+              <p>My teaching therefore combines traditional and innovative approaches rather than treating them as competing philosophies. Discussion, lecture, close reading, writing, quizzes, collaborative work, and direct instructor feedback remain valuable because they develop knowledge and intellectual discipline. At the same time, digital platforms, multimedia, and creative assignments can expand how students explore and demonstrate their learning. I have long experimented with this combination. In earlier courses, I developed web-based course resources that made materials more accessible and fostered communities of learners. Today, emerging AI technologies offer another opportunity for thoughtful experimentation. I want students not simply to use new technologies, but to understand them critically—to question their limitations, evaluate their outputs, and decide when human judgment should take precedence.</p>
+            </article>
+          </div>
+
+          <div class="teaching-closing">
+            <article>
+              <h3>Inclusive Student Success</h3>
+              <p>Underlying all of these practices is a commitment to inclusive student success. My work in community colleges, libraries, and outreach programs has brought me into classrooms and communities with students of different cultural, educational, and socioeconomic backgrounds. These experiences have reinforced the importance of designing learning opportunities that allow multiple pathways into a subject while maintaining meaningful academic standards. Inclusive teaching, to me, means broadening participation, incorporating diverse perspectives, remaining attentive to barriers that may not be immediately visible, and recognizing that students do not all begin from the same place. It also means helping students see their own experiences and interests as potential sources of intellectual inquiry.</p>
+            </article>
+            <article>
+              <h3>Teaching as an Iterative Practice</h3>
+              <p>Ultimately, I see teaching as an iterative practice. The instructor brings expertise, preparation, and structure, but students continually reshape how that expertise is communicated. My responsibility is not merely to convey information; it is to create the conditions in which students can develop confidence, curiosity, and increasing independence. I want students to leave my courses with knowledge they did not have before, but also with a stronger sense of what they are capable of doing with that knowledge. As technologies and educational environments change, the methods I use will continue to evolve. The underlying goal will remain the same: to make learning rigorous, relevant, and genuinely useful to the students I serve.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="teaching-section" id="evidence" aria-labelledby="evidence-title">
+        <div class="teaching-wrap">
+          <div class="teaching-section-head">
+            <h2 id="evidence-title">Selected Evidence of Teaching Effectiveness</h2>
+            <hr class="teaching-rule" />
+            <p>Selected excerpts from supervisor, colleague, and student evaluations. These quotations illustrate recurring instructional strengths and are not exhaustive summaries of all feedback.</p>
+          </div>
+
+          <div class="teaching-quotes">
+            <article class="teaching-quote">
+              <span class="teaching-badge">Supervisor · 2013</span>
+              <blockquote>
+                “For several semesters, Michael Stirm taught Writing Skills II and III in the Developmental Writing Department at Camden County College. With a demeanor reflecting his equally professional and personable nature, he engaged his students within a collegiate discourse to which they responded readily. Working closely with him, I observed his ability to solicit organized, well-supported essays from at-risk students.”
+              </blockquote>
+              <footer>Christine Webster, Ph.D., Formal Recommendation Letter, Camden County College (February 4, 2013; selected excerpt)</footer>
+            </article>
+            <article class="teaching-quote">
+              <span class="teaching-badge">Faculty colleague · 2012</span>
+              <blockquote>
+                “I am impressed with the detailed quality of your preparation, your individualized references to their topics, and your ability to teach to the students.”
+              </blockquote>
+              <footer>Dave Murphy, Adjunct Instructor of English, Atlantic Cape Community College (2012)</footer>
+            </article>
+            <article class="teaching-quote">
+              <span class="teaching-badge">Student evaluation · 2013</span>
+              <blockquote>
+                “This class strengthened my writing tremendously. The instructor was very clear and effective. Usually I don’t learn much from my English classes but I learned new writing skills from this one.”
+              </blockquote>
+              <footer>Official Student Evaluation, Department of English, Atlantic Cape Community College (2013; selected excerpt)</footer>
+            </article>
+            <article class="teaching-quote">
+              <span class="teaching-badge">Student comment · Spring 2015</span>
+              <blockquote>
+                “Stirm is a good professor. I have gained a lot of knowledge from him on how to write an effective research paper.”
+              </blockquote>
+              <footer>Selected Student Comment, GEN 2240: Introduction to Research, Stockton University (Spring 2015)</footer>
+            </article>
+          </div>
+
+          <div class="teaching-dossier">
+            <div>
+              <h3>Read the full 6-page dossier</h3>
+              <p>These quotations are selected excerpts. The complete Evidence of Teaching Effectiveness PDF includes supervisor observations, faculty endorsements, student evaluations, and recent digital pedagogy work.</p>
+            </div>
+            <a class="teaching-btn teaching-btn-primary" href="img/Evidence_of_Teaching_Effectiveness.pdf" target="_blank" rel="noopener">Download the full dossier</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="teaching-section teaching-section-alt" id="projects" aria-labelledby="projects-title">
+        <div class="teaching-wrap">
+          <div class="teaching-section-head">
+            <h2 id="projects-title">Instructional Innovation &amp; Digital Pedagogy</h2>
+            <hr class="teaching-rule" />
+            <p>The Craft of Language documents live Saint Joseph’s University course outcomes. The Quest and The Good Gray Poet are 2026 instructional design and AI pedagogy portfolio projects.</p>
+          </div>
+
+          <div class="teaching-showcase">
+            <article class="teaching-project">
+              <img src="img/items/item-craft.jpg" alt="The Craft of Language digital course community" />
+              <div class="teaching-project-body">
+                <span class="teaching-badge teaching-badge-live">Live SJU course · 2020</span>
+                <h3>The Craft of Language</h3>
+                <p>Digital Course Community, Saint Joseph’s University (2020). A custom WordPress learning environment developed for undergraduate English instruction, with an instructor-reported reduction of about 50% in student course inquiries.</p>
+                <a href="https://craft-of-language.lovable.app/" target="_blank" rel="noopener">Visit The Craft of Language</a>
+              </div>
+            </article>
+            <article class="teaching-project">
+              <img src="img/items/item-quest.jpg" alt="The Quest Introduction to Research Canvas prototype" />
+              <div class="teaching-project-body">
+                <span class="teaching-badge teaching-badge-portfolio">Instructional design · 2026</span>
+                <h3>The Quest — Introduction to Research</h3>
+                <p>15-Module Gamified Canvas LMS Prototype (2026). A gamified undergraduate research course redesign with a functional weekly prototype focused on source evaluation, evidence, and formative feedback.</p>
+                <a href="https://the-quest-canvas.lovable.app/" target="_blank" rel="noopener">Explore The Quest</a>
+              </div>
+            </article>
+            <article class="teaching-project">
+              <img src="img/items/item40.jpg" alt="The Good Gray Poet AI-assisted literary companion" />
+              <div class="teaching-project-body">
+                <span class="teaching-badge teaching-badge-portfolio">AI pedagogy · 2026</span>
+                <h3>The Good Gray Poet</h3>
+                <p>AI-Assisted Walt Whitman Literary Companion (2026). A conversational companion grounded in Whitman’s public-domain texts, designed to support close reading and independent literary interpretation.</p>
+                <a href="https://goodgraypoet.lovable.app/" target="_blank" rel="noopener">Try The Good Gray Poet</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="main-footer">
+      <div class="footer-content container">
+        <p style="font-weight: 600;">
+          Copyright &copy; 2026. All Rights Reserved
+        </p>
+        <div class="social">
+          <a
+            href="https://www.linkedin.com/in/mikestirm2"
+            target="blank"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a href="https://www.youtube.com/@MichaelStirmII" target="blank"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="https://github.com/PhillyMike20" target="blank"><i class="fab fa-git-square"></i></i></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
